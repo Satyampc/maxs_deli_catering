@@ -1608,7 +1608,139 @@ position: fixed;
     margin-top: 5px;
 }
 
+/* For Food Deivery */
 
+.maxs-delivery {
+  background: linear-gradient(135deg, #172b25, #263e32);
+  padding: 65px 20px;
+  text-align: center;
+  color: #fff;
+  border-radius: 12px;
+  font-family: inherit;
+  margin: 30px auto;
+}
+
+.maxs-delivery .delivery-content {
+  max-width: 760px;
+  margin: auto;
+}
+
+.maxs-delivery .delivery-tag {
+  display: inline-block;
+  background: #e9b84d;
+  color: #172b25;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  padding: 9px 18px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.maxs-delivery h2 {
+  color: #fff;
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.15;
+  margin: 0 0 18px;
+  font-weight: 800;
+}
+
+.maxs-delivery .delivery-subtitle {
+  color: #e6e9e6;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+
+.maxs-delivery .delivery-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px 25px;
+  margin: 25px 0 30px;
+  font-size: 15px;
+  color: #fff;
+}
+
+.maxs-delivery .delivery-offer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 45px;
+  background: rgba(255,255,255,.09);
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 12px;
+  max-width: 440px;
+  padding: 22px;
+  margin: 0 auto 28px;
+}
+
+.maxs-delivery .offer-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.maxs-delivery .offer-item strong {
+  color: #f2c45f;
+  font-size: 32px;
+}
+
+.maxs-delivery .offer-item span {
+  color: #e5e8e5;
+  font-size: 13px;
+}
+
+.maxs-delivery .offer-divider {
+  width: 1px;
+  height: 48px;
+  background: rgba(255,255,255,.3);
+}
+
+.maxs-delivery .delivery-btn {
+  display: inline-block;
+  background: #e9b84d;
+  color: #172b25;
+  padding: 16px 34px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: .25s ease;
+}
+
+.maxs-delivery .delivery-btn:hover {
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.maxs-delivery .delivery-btn span {
+  margin-left: 8px;
+}
+
+.maxs-delivery .delivery-note {
+  color: #c7d0ca;
+  font-size: 12px;
+  margin: 20px 0 0;
+}
+
+@media(max-width: 550px) {
+  .maxs-delivery {
+    padding: 45px 18px;
+  }
+
+  .maxs-delivery .delivery-highlights {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .maxs-delivery .delivery-offer {
+    gap: 25px;
+    padding: 18px 10px;
+  }
+}
 
 /* Main Swoop Path */
 @keyframes flySwoop {
