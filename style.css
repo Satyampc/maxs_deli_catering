@@ -79,13 +79,6 @@ p .fName,
   font-weight: 700 !important;
 }
 
-.navbar .flashing-banner {
-  position: static !important; /* Removes fixed positioning so it fits naturally in the navbar */
-  margin: 0;
-  padding: 4px 12px;
-  font-size: 1 rem !important;
-}
-
 .success {
   color: rgb(83, 83, 199);
 }
@@ -381,13 +374,10 @@ h2.mb-4 {
 }
 
 .flashing-banner {
-position: fixed;
+/* position: fixed; */
   top: 80px;
   right: 20px;
   z-index: 9999;
-  background-color: #ff0000;
-  color: #ffffff;
-  padding: 10px 20px;
   border-radius: 10px;
   font-weight: bold;
   animation: flashText 1s infinite;
