@@ -475,6 +475,20 @@ position: fixed;
   width: 100%;
 }
 
+.addon-notice {
+    display: inline-block;
+    margin-top: 5px;
+    margin-bottom: 8px;
+    padding: 4px 10px;
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffe69c;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
 @keyframes bounceIn {
   0% {
     transform: scale(0.5);
