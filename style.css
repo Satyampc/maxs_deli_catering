@@ -1365,34 +1365,6 @@ position: fixed;
   font-weight: bold;
 }
 
-/* Media for Jumbotron */
-/* @media (max-width:768px) {
-
-  .jumbotron {
-    min-height: 500px;
-    padding: 20px;
-  }
-
-  .brand-title {
-    font-size: 2rem;
-  }
-
-  .brand-subtitle {
-    font-size: 1.2rem;
-  }
-
-  .order-btn {
-    transform: translateY(40px);
-    width: 180px;
-    padding: 12px 20px;
-    font-size: .95rem;
-  }
-
-  .order-btn:hover {
-    transform: translateY(38px);
-  }
-} */
-
 .special-image {
   width: 250px;
   height: 250px;
@@ -1509,107 +1481,6 @@ position: fixed;
     margin-top: 10px;
     font-size: 16px;
     color: #666;
-}
-
-/* Thanksgiving Jumbotron Styling */
-.thanksgiving-jumbotron {
-  /* Replace URL below with your own ./img/thanksgiving-banner.jpg once uploaded */
-  background: linear-gradient(rgba(30, 15, 5, 0.65), rgba(30, 15, 5, 0.72)),
-              url('https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
-  min-height: 460px;
-  margin-top: 74px; /* Offsets fixed-top navbar */
-  color: #fff;
-  position: relative;
-  overflow: hidden;
-}
-
-.thanksgiving-card {
-  background-color: #fffdf9;
-  border: 2px solid #d4a373;
-  border-radius: 12px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.thanksgiving-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 20px rgba(139, 69, 19, 0.15) !important;
-}
-
-.thanksgiving-accent {
-  color: #8b4513;
-}
-
-.thanksgiving-badge {
-  background-color: #b85d19;
-  color: #fff;
-}
-
-.flying-turkey {
-  position: fixed;
-  top: 25%;
-  left: -90px;
-  font-size: 3rem;
-  z-index: 1050;
-  pointer-events: none;
-  user-select: none;
-  filter: drop-shadow(3px 5px 6px rgba(0, 0, 0, 0.45));
-  animation: flySwoop 12s ease-in-out infinite;
-}
-
-.turkey-1 {
-  animation-duration: 13s;
-  animation-delay: 0s;
-  font-size: 3.1rem;
-}
-
-/* Temp Church Add */
-.community-flyer-section {
-  padding: 2rem 1rem;
-  text-align: center;
-}
-
-.flyer-wrapper {
-  max-width: 480px; /* Keeps the flyer crisp on desktop without getting oversized */
-  margin: 0 auto;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-  border: 1px solid #e6dcc8;
-  background-color: #ffffff;
-}
-
-.flyer-wrapper img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-/* Temp Church Add */
-
-.turkey-2 {
-  animation-name: flySwoopHigh;
-  animation-duration: 15s;
-  animation-delay: 3.5s;
-  font-size: 2.3rem;
-}
-
-.turkey-3 {
-  animation-name: flySwoopLow;
-  animation-duration: 11s;
-  animation-delay: 7s;
-  font-size: 2.7rem;
-}
-
-.turkey-4 {
-  animation-duration: 14s;
-  animation-delay: 9.5s;
-  font-size: 2rem;
-}
-
-.availability-note {
-    font-size: 12px;
-    color: #777;
-    font-style: italic;
-    margin-top: 5px;
 }
 
 /* For Food Deivery */
@@ -1729,6 +1600,75 @@ position: fixed;
   font-size: 12px;
   margin: 20px 0 0;
 }
+
+/* TEMP CHRISTMAS - DELETE */
+.christmas-hours {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px 20px;
+    background: #fffaf2;
+    border: 2px solid #b22222;
+    border-radius: 12px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.christmas-hours h2 {
+    color: #b22222;
+    margin: 0 0 15px;
+}
+
+.christmas-hours .intro {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.christmas-hours .hours-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.christmas-hours .date {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.christmas-hours .open-time {
+    font-size: 18px;
+    font-weight: bold;
+    color: #228b22;
+    margin: 6px 0 0;
+}
+
+.christmas-hours .closed {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b22222;
+    margin: 6px 0 0;
+}
+
+.christmas-hours .greeting {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.christmas-hours .thank-you {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 0;
+}
+
+.christmas-hours .signature {
+    font-weight: bold;
+    color: #228b22;
+    margin: 15px 0 0;
+}
+
+/* TEMP CHRISTMAS - DELETE */
 
 @media(max-width: 550px) {
   .maxs-delivery {
