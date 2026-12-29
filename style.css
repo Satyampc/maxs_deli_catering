@@ -1601,6 +1601,18 @@ position: fixed;
   margin: 20px 0 0;
 }
 
+/* Awards for Max's Delicatessen */
+    #maxs-rg-award #rg26-b-circledLeaves27 {
+      box-sizing: content-box;
+      color: #0000ee;
+      font-family: "Times New Roman";
+      line-height: normal
+    }
+
+    #maxs-rg-award #rg26-b-circledLeaves27 * {
+      box-sizing: content-box
+    }
+/* Awards for Max's Delicatessen */
 
 @media(max-width: 550px) {
   .maxs-delivery {
