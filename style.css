@@ -1614,6 +1614,43 @@ position: fixed;
     }
 /* Awards for Max's Delicatessen */
 
+/* NEW YEARs NOTE DELETE BELOW - DELETE */
+.holiday-notice {
+    background-color: #fff8ed;
+    border: 1px solid #ead9bd;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    max-width: 650px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.notice-content h2 {
+    color: #9b2929;
+    margin-bottom: 15px;
+}
+
+.hours {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 20px 0;
+}
+
+.hours p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.signature {
+    font-weight: bold;
+    color: #9b2929;
+}
+
+/* NEW YEARs NOTE DELETE ABOVE - DELETE */
+
 @media(max-width: 550px) {
   .maxs-delivery {
     padding: 45px 18px;
