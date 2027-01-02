@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Specials (Mon–Fri) | Max's Delicatessen</title>
+  <meta name="description"
+    content="Daily specials are served Monday through Friday at Max's Delicatessen in Wayne, NJ. Browse our regular menu and sample weekday favorites." />
+  <link rel="icon" href="./img/max_deli_logo.png" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Shared + Specials Stylesheets -->
+  <link rel="stylesheet" href="./style.css?v=2.0" />
+  <link rel="stylesheet" href="./specials.css?v=2.0" />
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top max-navbar py-2">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="./index.html">
+        <img src="./img/max_deli_logo.png" alt="Max’s Deli Logo" height="46" class="me-2 rounded-circle" />
+        <span class="font-serif fst-italic fs-4">Max’s Delicatessen</span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+        aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./cateringDetails.html" target="_blank">Catering</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link d-inline-flex align-items-center gap-1" href="./webTemplates.html">
+              <span class="badge bg-danger rounded-pill" style="font-size: 0.65rem;">NEW</span>
+              <span>Web Templates</span>
+            </a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-danger rounded-pill px-4 fw-semibold shadow-sm"
+              href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank">
+              <i class="fa-solid fa-bag-shopping me-1"></i> Order Online
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Weekend Notice Hero -->
+  <header class="specials-hero text-center">
+    <div class="container">
+      <div class="date-pill mb-3">
+        <i class="fa-regular fa-clock"></i>
+        <span>Served Monday – Friday</span>
+      </div>
+      <h1 class="display-4 font-serif fw-bold mb-3">Weekend Menu Notice</h1>
+      <p class="lead text-light opacity-75 mx-auto mb-4" style="max-width: 660px;">
+        Our rotating <strong>Daily Specials</strong> are prepared fresh <strong>Monday through Friday</strong> and are not offered on Saturdays &amp; Sundays. Our full deli menu, breakfast sandwiches, and fresh salads are still available!
+      </p>
+
+      <!-- Action Buttons -->
+      <div class="specials-nav-pills d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <a href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank" class="btn btn-danger px-4">
+          <i class="fa-solid fa-utensils me-1"></i> Browse Full Menu
+        </a>
+        <a href="#sample-favorites" class="btn btn-outline-light px-4">
+          <i class="fa-solid fa-star me-1"></i> See Sample Specials
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Quick Award & 2027 Banner -->
+  <section class="bg-cream py-4 border-bottom">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-center gap-4 text-center text-md-start">
+      <div id="maxs-rg-award" style="display:flex;justify-content:center;align-items:center;min-height:140px;">
+        <link href="https://awards.infcdn.net/2026_new/badge-circledLeaves27.css" rel="stylesheet" />
+        <a id="rg26-b-circledLeaves27" target="_blank" href="https://restaurantguru.com/Maxs-Deli-Wayne"
+          class="rg26-b-circledLeaves27--light rg26-b-circledLeaves27--2025">
+          <span class="rg26-b-circledLeaves27__title">Recommended</span>
+          <span class="rg26-b-circledLeaves27__separator"></span>
+          <span class="rg26-b-circledLeaves27__name">Max's Delicatessen</span>
+        </a>
+      </div>
+      <div style="max-width: 460px;">
+        <span class="text-danger fw-bold text-uppercase small">Happy New Year 2027</span>
+        <h3 class="font-serif fw-bold mb-1">Same Wayne Tradition, Fresh New Year</h3>
+        <p class="text-muted mb-0 small">
+          Stop by Saturday (7:00 AM – 3:00 PM) for fresh breakfast sandwiches, cold cuts, and signature subs. We're back with hot daily specials every Monday morning!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container py-5">
+
+    <!-- Info Alert Banner -->
+    <div class="alert alert-warning border-0 shadow-sm rounded-4 p-4 mb-5 d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start">
+      <div class="fs-2 text-danger">
+        <i class="fa-solid fa-calendar-check"></i>
+      </div>
+      <div>
+        <h4 class="fw-bold mb-1" style="color: var(--max-brown);">Check Back Monday Morning!</h4>
+        <p class="mb-0 text-secondary">
+          Our daily soups, hot platters, and chef's salads rotate every weekday (Mon–Fri). Below is a peek at some of our regular customer favorites that appear throughout the week.
+        </p>
+      </div>
+    </div>
+
+    <!-- =====================================
+         SAMPLE WEEKDAY FAVORITES
+    ====================================== -->
+    <section id="sample-favorites" class="mb-5">
+      <div class="mb-4 text-center text-md-start">
+        <span class="text-danger text-uppercase fw-bold small">Mon – Fri Rotation</span>
+        <h2 class="section-heading display-6 d-block mb-1">Sample Daily Specials</h2>
+        <p class="text-muted small mb-0">Items below are examples of our weekday lineup and are <strong>not currently active for ordering</strong>.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Sample 1: Hot Pastrami -->
+        <div class="col-md-6 col-lg-4">
+          <div class="special-card">
+            <div class="special-card-img-wrap">
+              <img src="./img/resized-Hot_Pastrami.jpg" alt="Hot Pastrami" />
+              <span class="price-badge bg-secondary">Weekday Sample</span>
+            </div>
+            <div class="special-card-body">
+              <h3 class="special-card-title">Hot Pastrami</h3>
+              <p class="special-card-desc">
+                Thinly sliced hot pastrami topped with melted Swiss cheese piled on seedless rye &amp; dressed with mustard &amp; dill pickle.
+              </p>
+            </div>
+          </div>
+        </div>
+
+       <!-- Sample 2: BBQ Spare Ribs -->
+        <div class="col-md-6 col-lg-4">
+          <div class="special-card">
+            <div class="special-card-img-wrap">
+              <img src="./img/BBQ Ribs with Fries.png" alt="BBQ Spare Ribs with Fries" />
+              <span class="price-badge bg-secondary">Weekday Sample</span>
+            </div>
+            <div class="special-card-body">
+              <h3 class="special-card-title">BBQ Spare Ribs w/ Fries</h3>
+              <p class="special-card-desc">
+                Slow-smoked, tender spare ribs served with crispy fries &amp; a side of creamy coleslaw.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sample 3: Chicken Parmesan -->
+        <div class="col-md-6 col-lg-4">
+          <div class="special-card">
+            <div class="special-card-img-wrap">
+              <img src="./img/Chicken-Parm-Sandwich.jpg" alt="Chicken Parmesan" />
+              <span class="price-badge bg-secondary">Weekday Sample</span>
+            </div>
+            <div class="special-card-body">
+              <h3 class="special-card-title">Chicken Parmesan</h3>
+              <p class="special-card-desc">
+                Tender chicken breast topped with marinara sauce and melted mozzarella cheese, served as a Sandwich or Platter.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sample 4: Cream of Broccoli Soup -->
+        <div class="col-md-6 col-lg-4">
+          <div class="special-card">
+            <div class="special-card-img-wrap">
+              <img src="./img/Cream of Broccoli Soup.jpg" alt="Cream of Broccoli Soup" />
+              <span class="price-badge bg-secondary">Sample Soup</span>
+            </div>
+            <div class="special-card-body">
+              <h3 class="special-card-title">Cream of Broccoli Soup</h3>
+              <p class="special-card-desc">
+                Creamy, comforting soup blended with fresh broccoli and savory seasonings in a smooth, rich cream base.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sample 5: Broccoli Crunch Salad -->
+        <div class="col-md-6 col-lg-4">
+          <div class="special-card">
+            <div class="special-card-img-wrap">
+              <img src="./img/Broccoli-Crunch-Salad.jpg" alt="Broccoli Crunch Salad" />
+              <span class="price-badge bg-secondary">Sample Salad</span>
+            </div>
+            <div class="special-card-body">
+              <h3 class="special-card-title">Broccoli Crunch Salad</h3>
+              <p class="special-card-desc">
+                Crisp broccoli florets mixed with sweet craisins and crunchy glazed walnuts for a fresh and flavorful side dish.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sample 6: Roast Beef Wrap -->
+        <div class="col-md-6 col-lg-4">
+          <div class="special-card">
+            <div class="special-card-img-wrap">
+              <img src="./img/Roast Beef Wrap w Avocado.jpg" alt="Roast Beef Wrap - Special" />
+              <span class="price-badge bg-secondary">Weekday Sample</span>
+            </div>
+            <div class="special-card-body">
+              <h3 class="special-card-title">Roast Beef Wrap Special</h3>
+              <p class="special-card-desc">
+                Roast beef, fresh mozzarella, roasted peppers, avocado, romaine lettuce &amp; horseradish sauce on your choice of wrap.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order CTA Banner -->
+    <div class="gift-banner p-4 p-md-5 text-center shadow-sm mt-5">
+      <h3 class="font-serif fw-bold mb-2" style="color: var(--max-brown);">Hungry Today?</h3>
+      <p class="text-secondary mb-4 mx-auto" style="max-width: 560px;">
+        Our regular menu is always available! Order ahead online for fast pickup, or give us a call at <strong>(973) 694-3163</strong>.
+      </p>
+      <div class="d-flex justify-content-center flex-wrap gap-3">
+        <a href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank"
+          class="btn btn-danger btn-lg rounded-pill px-5 fw-semibold shadow-sm">
+          <i class="fa-solid fa-bag-shopping me-2"></i> Order Regular Menu
+        </a>
+        <a href="./cateringDetails.html" target="_blank" class="btn btn-outline-dark btn-lg rounded-pill px-4 fw-semibold">
+          View Catering Menu
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Google Map -->
+  <section class="pb-5">
+    <div class="container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3014.142371057927!2d-74.27081082483372!3d40.93454682396306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c303ca71ff7acf%3A0x57747a98d33d1bee!2sMax&#39;s%20Delicatessen!5e0!3m2!1sen!2sus!4v1754152444490!5m2!1sen!2sus"
+        id="map" class="map-frame" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Max's Delicatessen Location Map"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-footer pt-5 pb-4 mt-4">
+    <div class="container">
+      <div class="row g-4 text-center text-md-start">
+        <div class="col-md-4">
+          <h5 class="font-serif fw-bold text-white mb-3">Max’s Delicatessen</h5>
+          <p class="small text-secondary mb-3">
+            Fresh sandwiches, breakfast, salads, catering, and more. Serving Wayne, NJ with quality food and friendly service since 1980.
+          </p>
+          <div class="d-flex justify-content-center justify-content-md-start gap-3">
+            <a href="https://www.facebook.com/profile.php?id=61584419571452" target="_blank" aria-label="Facebook">
+              <i class="fab fa-facebook fa-lg"></i>
+            </a>
+            <a href="https://www.instagram.com/themaxsdeli/" target="_blank" aria-label="Instagram">
+              <i class="fab fa-instagram fa-lg"></i>
+            </a>
+            <a href="https://www.tiktok.com/@maxsdeliwayne" target="_blank" aria-label="TikTok">
+              <i class="fab fa-tiktok fa-lg"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <h5 class="fw-bold text-white mb-3">Contact Us</h5>
+          <p class="small mb-2">
+            <i class="fas fa-envelope me-2 text-warning"></i>
+            <a href="mailto:themaxsdeli@gmail.com">themaxsdeli@gmail.com</a>
+          </p>
+          <p class="small mb-2">
+            <i class="fas fa-phone me-2 text-warning"></i>
+            <a href="tel:+19736943163">(973) 694-3163</a>
+          </p>
+          <p class="small mb-2">
+            <i class="fas fa-fax me-2 text-warning"></i>
+            973-694-4690
+          </p>
+          <p class="small mb-0">
+            <i class="fas fa-map-marker-alt me-2 text-warning"></i>
+            1484 Route 23, Wayne, NJ 07470
+          </p>
+        </div>
+
+        <div class="col-md-4">
+          <h5 class="fw-bold text-white mb-3">Hours &amp; Delivery</h5>
+          <p class="small mb-1">
+            <i class="fas fa-clock me-2 text-warning"></i>Mon – Fri: 6:00 AM – 5:00 PM
+          </p>
+          <p class="small mb-3">
+            <i class="fas fa-clock me-2 text-warning"></i>Sat: 7:00 AM – 3:00 PM
+          </p>
+          <div class="d-flex flex-wrap justify-content-center justify-content-md-start gap-2">
+            <a href="https://grubhub.com/restaurant/maxs-delicatessen-1484-nj-23-wayne/15067224" target="_blank" class="delivery-badge-btn bg-white" title="Grubhub">
+              <img src="./img/GrubHub.png" alt="Grubhub" style="height: 20px;" />
+            </a>
+            <a href="https://www.order.store/store/maxs-delicatessen-1484-new-jersey-23/a7KoXjPyWLquJHBzbHyqpg" target="_blank" class="delivery-badge-btn bg-white" title="UberEats">
+              <img src="./img/uberEats.png" alt="UberEats" style="height: 20px;" />
+            </a>
+            <a href="YOUR_DOORDASH_URL_HERE" target="_blank" class="delivery-badge-btn bg-white" title="DoorDash">
+              <img src="./img/DoorDash.png" alt="DoorDash" style="height: 20px;" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-4 opacity-25" />
+
+      <div class="text-center small text-secondary">
+        <p class="mb-1">© 2027 Max’s Deli | Fresh Food • Catering • Online Ordering</p>
+        <p class="mb-0 developer-sig">Developed with ❤️ by Sam C</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
