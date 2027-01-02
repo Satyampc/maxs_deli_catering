@@ -4,56 +4,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Max's Delicatessen | Breakfast, Lunch & Catering | Wayne, NJ</title>
+  <title>Max's Delicatessen | Breakfast, Lunch &amp; Catering | Wayne, NJ</title>
   <meta name="description"
-    content="Fresh breakfast, sandwiches, wraps, burgers, salads and catering in Wayne, NJ. Order online for pickup or delivery from Max's Delicatessen.">
-  <link rel="icon" href="img/max_deli_logo.png" />
-  <link rel="stylesheet" href="./style.css?v=1.6" />
-  <script src="./script.js" defer></script>
+    content="Fresh breakfast, handcrafted sandwiches, wraps, burgers, salads, and catering in Wayne, NJ. Order online for pickup or delivery from Max's Delicatessen." />
+  <link rel="icon" href="./img/max_deli_logo.png" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
   <script src="https://kit.fontawesome.com/863a30ca91.js" crossorigin="anonymous"></script>
+
   <!-- Bootstrap 5 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-  <!-- Bootstrap 5 JS (for navbar toggler) -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Fonts Style -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- Custom Styles & Scripts -->
+  <link rel="stylesheet" href="./style.css?v=2.0" />
+  <script src="./script.js" defer></script>
 
 </head>
 
 <body>
 
   <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container-fluid px-4">
-
-      <!-- Left: Logo and Brand -->
-      <a class="navbar-brand d-flex align-items-center" href="./index.html">
-        <img src="./img/max_deli_logo.png" alt="Max’s Deli Logo" height="48" class="me-2">
-        <span class="fst-italic">Max’s Delicatessen</span>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top max-navbar py-2">
+    <div class="container">
+      <!-- Brand -->
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="./index.html">
+        <img src="./img/max_deli_logo.png" alt="Max’s Deli Logo" height="46" class="me-2 rounded-circle" />
+        <span class="font-serif fst-italic fs-4">Max’s Delicatessen</span>
       </a>
 
-      <!-- Mobile Menu Toggle Button -->
-      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
         aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
-      <!-- Right Menu Links -->
-      <div class="navbar-brand collapse navbar-collapse justify-content-end" id="navbarContent">
-        <ul class="navbar-nav align-items-center gap-2 mt-3 mt-lg-0">
+      <!-- Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" target="_blank" href="https://themaxsdeli.cloveronline.com/menu/all">Menu</a>
-          </li>
-                    <li class="nav-item">
-            <a class="nav-link active" target="_blank" href="./cateringDetails.html">Catering</a>
+            <a class="nav-link" href="#services">Services</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link active d-inline-flex align-items-center gap-1" href="./webTemplates.html">
-              <span class="badge bg-danger rounded-pill ms-1" style="font-size: 0.65rem; vertical-align: middle;">NEW</span>
+            <a class="nav-link" href="#reviews">Reviews</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">Our Story</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./cateringDetails.html" target="_blank">Catering</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link d-inline-flex align-items-center gap-1" href="./webTemplates.html">
+              <span class="badge bg-danger rounded-pill" style="font-size: 0.65rem;">NEW</span>
               <span>Web Templates</span>
+            </a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-danger rounded-pill px-4 fw-semibold shadow-sm"
+              href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank">
+              <i class="fas fa-shopping-bag me-1"></i> Order Now
             </a>
           </li>
         </ul>
@@ -61,119 +74,104 @@
     </div>
   </nav>
 
-  <!-- Video Background Hero Section -->
-  <header class="hero-header position-relative overflow-hidden text-center text-white d-flex align-items-center justify-content-center">
+  <!-- Hero Section -->
+  <header class="hero-2027 position-relative overflow-hidden text-center text-white d-flex align-items-center">
     <video class="hero-video" autoplay loop playsinline muted poster="./img/Deli_Main_Banner.png">
-      <source src="./videos/deli-loop1.mp4" type="video/mp4">
+      <source src="./videos/deli-loop1.mp4" type="video/mp4" />
       Your browser does not support HTML5 video.
     </video>
-    
     <div class="hero-overlay"></div>
 
     <div class="container position-relative z-3 py-5">
-      <h1 class="display-3 fw-bold text-white mb-3">
-        Handcrafted Sandwiches & Hot Specials
-      </h1>
-      <!-- <p class="lead text-light mb-4 mx-auto" style="max-width: 700px;">
-        Crispy fries, 6-foot party subs, piled-high roast beef, hot sizzling breakfast, and fresh deli specials made every morning.
-      </p> -->
-      <div class="d-flex justify-content-center gap-3 flex-wrap">
-        <a href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank" class="btn btn-danger btn-lg rounded-pill px-4 fw-bold shadow">
-          <i class="fas fa-shopping-cart me-2"></i> Order Online
-        </a>
-      </div>
-      <span class="mt-5 badge bg-danger text-white px-3 py-2 rounded-pill fw-bold text-uppercase mb-3">
-        Fresh Daily • Local Favorite Since 1980
+      <span class="badge rounded-pill px-3 py-2 mb-4 text-uppercase fw-semibold"
+        style="background: rgba(193, 18, 31, 0.9); letter-spacing: 1px;">
+        Wayne, NJ • Serving Since 1980
       </span>
 
-            <div class="d-flex justify-content-center gap-3 flex-wrap">
-        <a href="./dailySpecial.html" target="_blank" class="flashing-banner btn btn-success rounded-pill px-4 fw-bold shadow">
-          </i> 🔥 Daily Specials!! 🔥
+      <h1 class="display-2 font-serif fw-bold text-white mb-3">
+        Handcrafted Sandwiches<br class="d-none d-md-inline" /> &amp; Hot Deli Specials
+      </h1>
+
+      <p class="lead text-light opacity-75 mb-5 mx-auto" style="max-width: 650px;">
+        Hot sizzling breakfast, piled-high roast beef, 6-foot party subs, homemade salads, and fresh daily specials made every morning.
+      </p>
+
+      <div class="d-flex justify-content-center align-items-center gap-3 flex-wrap">
+        <a href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank"
+          class="btn btn-danger btn-lg rounded-pill px-5 py-3 fw-bold shadow">
+          <i class="fas fa-shopping-cart me-2"></i> Order Online
         </a>
+        <a href="./dailySpecial.html" target="_blank"
+          class="btn btn-success btn-lg rounded-pill px-5 py-3 fw-bold shadow flashing-banner">
+          <i class="fas fa-fire me-2"></i> Daily Specials
+        </a>
+      </div>
+
+      <!-- Quick Info Strip -->
+      <div class="row justify-content-center mt-5 pt-3 g-3">
+        <div class="col-auto">
+          <span class="badge bg-dark bg-opacity-75 px-3 py-2 rounded-pill fw-normal">
+            <i class="fas fa-clock text-warning me-2"></i>Mon–Fri: 6 AM – 5 PM • Sat: 7 AM – 3 PM
+          </span>
+        </div>
+        <div class="col-auto">
+          <a href="tel:+19736943163" class="badge bg-dark bg-opacity-75 px-3 py-2 rounded-pill fw-normal text-white text-decoration-none">
+            <i class="fas fa-phone text-warning me-2"></i>(973) 694-3163
+          </a>
+        </div>
+        <div class="col-auto">
+          <span class="badge bg-dark bg-opacity-75 px-3 py-2 rounded-pill fw-normal">
+            <i class="fas fa-map-marker-alt text-warning me-2"></i>1484 Route 23, Wayne, NJ
+          </span>
+        </div>
       </div>
     </div>
   </header>
-  
-  <hr />
 
-  <!-- <section class="maxs-delivery">
-  <div class="delivery-content">
-    <span class="delivery-tag">🚗 DELIVERY COMMING SOON</span>
-
-    <h2>Your Max's Favorites, Delivered!</h2>
-
-    <p class="delivery-subtitle">
-      Craving your favorite deli sandwiches, homemade salads,
-      or hot meals? Enjoy the taste of Max's Deli without
-      leaving home or the office!
-    </p>
-
-    <div class="delivery-highlights">
-      <div>🥪 Freshly Made Sandwiches</div>
-      <div>🥗 Homemade Salads</div>
-      <div>🍽️ Delicious Hot Meals</div>
-    </div>
-
-    <div class="delivery-offer">
-      <div class="offer-item">
-        <strong>$25</strong>
-        <span>Minimum Order</span>
+  <!-- Quick Award & 2027 Banner -->
+  <section class="bg-cream py-4 border-bottom">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-center gap-4 text-center text-md-start">
+      <div id="maxs-rg-award" style="display:flex;justify-content:center;align-items:center;min-height:140px;">
+        <link href="https://awards.infcdn.net/2026_new/badge-circledLeaves27.css" rel="stylesheet" />
+        <a id="rg26-b-circledLeaves27" target="_blank" href="https://restaurantguru.com/Maxs-Deli-Wayne"
+          class="rg26-b-circledLeaves27--light rg26-b-circledLeaves27--2025">
+          <span class="rg26-b-circledLeaves27__title">Recommended</span>
+          <span class="rg26-b-circledLeaves27__separator"></span>
+          <span class="rg26-b-circledLeaves27__name">Max's Delicatessen</span>
+        </a>
+      </div>
+      <div style="max-width: 460px;">
+        <span class="text-danger fw-bold text-uppercase small">Happy New Year 2027</span>
+        <h3 class="font-serif fw-bold mb-1">Same Wayne Tradition, Fresh New Year</h3>
+        <p class="text-muted mb-0 small">
+          Whether it's your morning egg &amp; cheese, a quick lunch run, or catering for the whole office, we're back to our regular hours and ready to serve you.
+        </p>
       </div>
     </div>
-    <p class="delivery-note">
-      Convenient delivery powered by DoorDash Drive.
-    </p>
-  </div>
-</section> -->
+  </section>
 
-<section class="holiday-notice">
-    <div class="notice-content">
-        <h2>Holiday Hours Notice 🎉</h2>
-        <p>Please note our updated business hours:</p>
+  <!-- Services Section -->
+  <section id="services" class="py-5 my-3">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="text-danger text-uppercase fw-bold small">Order Your Way</span>
+        <h2 class="font-serif display-5 fw-bold mt-1">Fresh From Our Counter</h2>
+      </div>
 
-        <div class="hours">
-            <p><strong>Today:</strong> Closing early at 3:00 PM</p>
-            <p><strong>Friday, January 1st:</strong> CLOSED</p>
-        </div>
-
-        <p>Wishing everyone a Happy and Healthy New Year!</p>
-        <p class="signature">– Max’s Deli & Catering</p>
-    </div>
-</section>
-
-<!-- NEW YEAR's NOTE DELETE ABOVE -->
-<hr>
-<div id="maxs-rg-award"
-  style="display:flex;justify-content:center;align-items:center;margin:24px auto 0;width:100%;min-height:200px;">
-  <style>
-
-  </style>
-  
-  <link href="https://awards.infcdn.net/2026_new/badge-circledLeaves27.css" rel="stylesheet" /><a
-    id="rg26-b-circledLeaves27" target="_blank" href="https://restaurantguru.com/Maxs-Deli-Wayne"
-    class="rg26-b-circledLeaves27--light rg26-b-circledLeaves27--2025"> <span
-      class="rg26-b-circledLeaves27__title">Recommended</span> <span class="rg26-b-circledLeaves27__separator"></span>
-    <span class="rg26-b-circledLeaves27__name">Max's Delicatessen</span></a>
-</div>
-
-  <hr>
-  
-  <!-- Max's Services -->
-  <section id="feat" class="py-5">
-    <div class="container">
-      <div class="row justify-content-center g-">
-
+      <div class="row g-4 justify-content-center">
         <!-- Card 1 -->
         <div class="col-lg-4 col-md-6">
-          <div class="feature-card">
-            <i class="fas fa-star feature-icon"></i>
-            <h3>Today's Specials</h3>
-            <p>
-              Discover today's fresh breakfast specials, hot lunch favorites,
-              homemade soups, signature sandwiches, and limited-time deli deals.
-              Made fresh daily while supplies last!
-            </p>
-            <a href="https://www.themaxsdeli.com/dailySpecial.html" target="_blank" class="btn btn-outline-danger">
+          <div class="modern-card text-center d-flex flex-column align-items-center justify-content-between">
+            <div>
+              <div class="icon-circle">
+                <i class="fas fa-star"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-3">Today's Specials</h3>
+              <p class="text-muted">
+                Discover today's fresh breakfast specials, hot lunch favorites, homemade soups, signature sandwiches, and limited-time deli deals made fresh daily while supplies last.
+              </p>
+            </div>
+            <a href="./dailySpecial.html" target="_blank" class="btn btn-outline-danger rounded-pill px-4 mt-3 fw-semibold">
               View Today's Menu
             </a>
           </div>
@@ -181,429 +179,395 @@
 
         <!-- Card 2 -->
         <div class="col-lg-4 col-md-6">
-          <div class="feature-card">
-            <i class="fas fa-shopping-cart feature-icon"></i>
-            <h3>Easy Online Ordering</h3>
-            <p>
-              Skip the wait and place your order online for quick
-              pickup or delivery. Fresh food is only a few clicks away.
-            </p>
-            <a href="https://themaxsdeli.cloveronline.com/menu/all" class="btn btn-danger" target="_blank">
+          <div class="modern-card text-center d-flex flex-column align-items-center justify-content-between border-danger border-opacity-25">
+            <div>
+              <div class="icon-circle" style="background: rgba(193, 18, 31, 0.14);">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-3">Easy Online Ordering</h3>
+              <p class="text-muted">
+                Skip the line and place your order online directly through Clover for fast pickup. Fresh breakfast and lunch are only a few clicks away.
+              </p>
+            </div>
+            <a href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank" class="btn btn-danger rounded-pill px-4 mt-3 fw-semibold shadow-sm">
               Order Online
             </a>
           </div>
         </div>
 
         <!-- Card 3 -->
-        <!-- Card 3: Third-Party Delivery -->
         <div class="col-lg-4 col-md-6">
-          <div class="feature-card d-flex flex-column align-items-center justify-content-between">
+          <div class="modern-card text-center d-flex flex-column align-items-center justify-content-between">
             <div>
-              <i class="fas fa-motorcycle feature-icon"></i>
-              <h3>Third-Party Delivery</h3>
-              <p>
-                Enjoy Max's Delicatessen delivered straight to your door through
-                your favorite delivery partners.
+              <div class="icon-circle">
+                <i class="fas fa-motorcycle"></i>
+              </div>
+              <h3 class="h4 fw-bold mb-3">Delivery Partners</h3>
+              <p class="text-muted">
+                Enjoy Max's Delicatessen delivered straight to your home or office through your favorite delivery apps.
               </p>
             </div>
 
-            <!-- Active Clickable Delivery Badges -->
-            <div class="delivery-links-wrapper w-100 mt-3">
-              <a href="https://grubhub.com/restaurant/maxs-delicatessen-1484-nj-23-wayne/15067224" target="_blank"
-                class="delivery-badge-btn me-2 mb-2" title="Order on Grubhub">
-                <img src="./img/GrubHub.png" alt="Grubhub">
-              </a>
-              <a href="https://www.order.store/store/maxs-delicatessen-1484-new-jersey-23/a7KoXjPyWLquJHBzbHyqpg"
-                target="_blank" class="delivery-badge-btn me-2 mb-2" title="Order on UberEats">
-                <img src="./img/uberEats.png" alt="UberEats">
-              </a>
-              <a href="YOUR_DOORDASH_URL_HERE" target="_blank" class="delivery-badge-btn mb-2"
-                title="Order on DoorDash">
-                <img src="./img/DoorDash.png" alt="DoorDash">
-              </a>
+            <div class="w-100 mt-2">
+              <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a href="https://grubhub.com/restaurant/maxs-delicatessen-1484-nj-23-wayne/15067224" target="_blank"
+                  class="delivery-badge-btn" title="Order on Grubhub">
+                  <img src="./img/GrubHub.png" alt="Grubhub" />
+                </a>
+                <a href="https://www.order.store/store/maxs-delicatessen-1484-new-jersey-23/a7KoXjPyWLquJHBzbHyqpg"
+                  target="_blank" class="delivery-badge-btn" title="Order on UberEats">
+                  <img src="./img/uberEats.png" alt="UberEats" />
+                </a>
+                <a href="YOUR_DOORDASH_URL_HERE" target="_blank" class="delivery-badge-btn" title="Order on DoorDash">
+                  <img src="./img/DoorDash.png" alt="DoorDash" />
+                </a>
+              </div>
+              <p class="small fst-italic text-danger fw-semibold mt-3 mb-0">
+                Tap your favorite app to start your order!
+              </p>
             </div>
-
-            <!-- Catchy Callout Note -->
-            <p class="small fst-italic text-danger fw-semibold mt-2 mb-0">
-              ✨ Tap your favorite above to start your order!
-            </p>
-
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <hr>
-
-  <!-- Google Reviews Section -->
-<section class="container my-5">
-  <div class="text-center mb-4">
-    <h2 class="fst-italic fw-bold">What Our Customers Say</h2>
-    <p class="text-muted mb-1">
-      <span class="text-warning">
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star"></i>
-        <i class="fas fa-star-half-stroke"></i>
-      </span>
-      <strong class="ms-1">4.4 / 5</strong> based on Google Reviews
-    </p>
-  </div>
-
-  <!-- 3-Column Flexbox Row -->
-  <div class="row g-4">
-    
-    <!-- Review 1 -->
-    <div class="col-md-4 d-flex">
-      <div class="card shadow-sm border-0 w-100 p-3">
-        <div class="card-body d-flex flex-column">
-          <div class="d-flex justify-content-between align-items-center mb-2">
-            <div class="text-warning">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fab fa-google text-muted"></i>
-          </div>
-          <p class="card-text fst-italic flex-grow-1">
-            "My husband called this morning to order 8 sandwiches for my niece's first homecoming game at William Patterson. We do not live in the area. He found Max's by searching for delis near her college. Wow! What luck that we found your place! The process of ordering was smooth, the sandwiches were exactly as requested, and they were 100% made with love.  Anytime we are in Passaic County, we will definitely come back!"
-          </p>
-          <div class="mt-3 pt-2 border-top">
-            <h6 class="mb-0 fw-bold">Erin L Kelly</h6>
-            <small class="text-muted">Local Guide Level 5</small>
-          </div>
-        </div>
+  <!-- Food Gallery Carousel -->
+  <section class="bg-cream py-5">
+    <div class="container py-2">
+      <div class="text-center mb-4">
+        <span class="text-danger text-uppercase fw-bold small">Made Fresh Daily</span>
+        <h2 class="font-serif display-6 fw-bold mt-1">A Look Inside the Deli</h2>
       </div>
-    </div>
 
-    <!-- Review 2 -->
-    <div class="col-md-4 d-flex">
-      <div class="card shadow-sm border-0 w-100 p-3">
-        <div class="card-body d-flex flex-column">
-          <div class="d-flex justify-content-between align-items-center mb-2">
-            <div class="text-warning">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fab fa-google text-muted"></i>
-          </div>
-          <p class="card-text fst-italic flex-grow-1">
-            "loved my roast beef with gravy today thanks guys one of kind sandwich .!!! love the new girl very fast and sufficient and my sandwich was made with love every time since she been there thanks again guys"
-          </p>
-          <div class="mt-3 pt-2 border-top">
-            <h6 class="mb-0 fw-bold">Carmen LaRosa</h6>
-            <small class="text-muted">Local Guide Level 4</small>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Review 3 -->
-    <div class="col-md-4 d-flex">
-      <div class="card shadow-sm border-0 w-100 p-3">
-        <div class="card-body d-flex flex-column">
-          <div class="d-flex justify-content-between align-items-center mb-2">
-            <div class="text-warning">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fab fa-google text-muted"></i>
-          </div>
-          <p class="card-text fst-italic flex-grow-1">
-            "The owner of the place is very sweet and nice man, he understands hospitality and is the definition of good business owner. The Deli is a staple and back bone of the community, so thank you for the exceptional food and service."
-          </p>
-          <div class="mt-3 pt-2 border-top">
-            <h6 class="mb-0 fw-bold">Joshua Weis</h6>
-            <small class="text-muted">Local Guide Level 4</small>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Call to Action Link to Real Google Page -->
-  <div class="text-center mt-4">
-    <a href="https://www.google.com/maps/place/Max's+Delicatessen/@40.9345428,-74.2708108,17z/data=!4m8!3m7!1s0x89c303ca71ff7acf:0x57747a98d33d1bee!8m2!3d40.9345428!4d-74.2682359!9m1!1b1!16s%2Fg%2F1tnplymn?entry=ttu&g_ep=EgoyMDI2MTExNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-outline-dark btn-sm">
-      <i class="fab fa-google me-1"></i> Read More Reviews on Google
-    </a>
-  </div>
-</section>
-
-  <hr />
-
-<!-- Gift Card Promo Box -->
-<section class="container my-5">
-  <div class="p-4 p-md-5 rounded-3 shadow-sm text-center" style="background-color: #f8f1e5; border: 2px solid #8b4513;">
-    <i class="fa-solid fa-gift fa-2x text-danger mb-2"></i>
-    <h3 class="fw-bold fst-italic" style="color: #8b4513;">Max’s Deli Gift Cards Available!</h3>
-    <p class="mb-3 mx-auto" style="max-width: 600px; color: #333;">
-      Looking for the perfect gift for coworkers, family, or teachers? Stop by our counter at <strong>1484 Route 23</strong> to pick up a Max’s Delicatessen gift card in any amount.
-    </p>
-    <a href="tel:+19736943163" class="btn btn-danger">
-      <i class="fa-solid fa-phone me-1"></i> Call Ahead: (973) 694-3163
-    </a>
-  </div>
-</section>
-
-  <hr>
-  <br />
-
-  
-<!-- Carousel Container -->
-  <div class="container-fluid">
-    <div class="row">
-      <div id="carouselExampleCaptions" class="carousel slide carousel-dark" data-bs-ride="carousel"
-        data-bs-interval="1500">
-        <div class="carousel-indicators">
-          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
-            aria-current="true" aria-label="Slide 1"></button>
-          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-            aria-label="Slide 2"></button>
-          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-            aria-label="Slide 3"></button>
-        </div>
+      <div id="deliGalleryCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
         <div class="carousel-inner">
+          <!-- Slide 1 -->
           <div class="carousel-item active">
-            <div class="row">
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/b52.jpg" class="d-block w-100" alt="B-62 Sandwich">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="card gallery-card">
+                  <img src="./img/b52.jpg" class="w-100 gallery-img" alt="B-52 Sandwich" />
                 </div>
               </div>
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/bagels.jpg" class="d-block w-100" alt="Bagels">
+              <div class="col-md-4 d-none d-md-block">
+                <div class="card gallery-card">
+                  <img src="./img/bagels.jpg" class="w-100 gallery-img" alt="Fresh Bagels" />
                 </div>
               </div>
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/torpedp.jpg" class="d-block w-100" alt="Torpedo">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="carousel-item">
-            <div class="row">
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/breakfast.jpg" class="d-block w-100" alt="Berakfast">
-                </div>
-              </div>
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/COLD SANDWICHES.jpg" class="d-block w-100" alt="Cold Sandwiches">
-                </div>
-              </div>
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/HOT SANDWICHES.jpg" class="d-block w-100" alt="HOT SANDWICHES">
+              <div class="col-md-4 d-none d-md-block">
+                <div class="card gallery-card">
+                  <img src="./img/torpedp.jpg" class="w-100 gallery-img" alt="Torpedo Sub" />
                 </div>
               </div>
             </div>
           </div>
+
+          <!-- Slide 2 -->
           <div class="carousel-item">
-            <div class="row">
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/landmine.jpg" class="d-block w-100" alt="landmine Sand">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="card gallery-card">
+                  <img src="./img/breakfast.jpg" class="w-100 gallery-img" alt="Breakfast" />
                 </div>
               </div>
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/salads.jpg" class="d-block w-100" alt="Salads">
+              <div class="col-md-4 d-none d-md-block">
+                <div class="card gallery-card">
+                  <img src="./img/COLD SANDWICHES.jpg" class="w-100 gallery-img" alt="Cold Sandwiches" />
                 </div>
               </div>
-              <div class="col-md-4 col-sm-6 col-xs-12 mt-2 p-1">
-                <div class="card">
-                  <img src="./img/soups.jpg" class="d-block w-100" alt="Soups">
+              <div class="col-md-4 d-none d-md-block">
+                <div class="card gallery-card">
+                  <img src="./img/HOT SANDWICHES.jpg" class="w-100 gallery-img" alt="Hot Sandwiches" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="card gallery-card">
+                  <img src="./img/landmine.jpg" class="w-100 gallery-img" alt="Landmine Sandwich" />
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block">
+                <div class="card gallery-card">
+                  <img src="./img/salads.jpg" class="w-100 gallery-img" alt="Salads" />
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block">
+                <div class="card gallery-card">
+                  <img src="./img/soups.jpg" class="w-100 gallery-img" alt="Homemade Soups" />
                 </div>
               </div>
             </div>
           </div>
         </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#deliGalleryCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#deliGalleryCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
       </div>
     </div>
-  </div>
+  </section>
 
-  <hr />
-  <section id="about" class="about-section py-5">
+  <!-- About / Story Section -->
+  <section id="about" class="py-5 my-4">
     <div class="container">
-
-      <div class="row align-items-center">
-
-        <!-- Left Section-->
-        <div id="introSec" class="col-lg-6 mb-4">
-
-          <img src="./img/Sandwich_Platter_1.jpeg" class="img-fluid rounded shadow-lg" alt="Sandwich Platter">
-
-        </div>
-
-        <!-- Right Section -->
+      <div class="row align-items-center g-5">
         <div class="col-lg-6">
-
-          <h5 class="text-danger text-uppercase fw-bold">
-            Since 1980
-          </h5>
-
-          <h2 class="display-4 fw-bold">
+          <img src="./img/Sandwich_Platter_1.jpeg" class="img-fluid rounded-4 shadow-lg" alt="Max's Deli Sandwich Platter" />
+        </div>
+        <div class="col-lg-6">
+          <span class="text-danger text-uppercase fw-bold small">Local Favorite Since 1980</span>
+          <h2 class="font-serif display-5 fw-bold mt-2 mb-4">
             Welcome to <span class="text-danger">Max's Delicatessen</span>
           </h2>
-
-          <p class="lead mt-4">
-            For over four decades, Max's Delicatessen has proudly served Wayne, New Jersey, with fresh breakfast,
-            handcrafted sandwiches, homemade salads, and exceptional catering. We believe in quality ingredients,
-            generous portions, and friendly service that keeps our customers coming back.
+          <p class="lead text-muted mb-4">
+            For over four decades, Max's Delicatessen has proudly served Wayne, New Jersey, with fresh breakfast, handcrafted sandwiches, homemade salads, and exceptional catering. We believe in quality ingredients, generous portions, and friendly service that keeps our community coming back.
           </p>
 
-          <div class="row mt-4">
-
+          <div class="row g-3 mb-4">
             <div class="col-6">
-              ✔ Fresh Daily
+              <div class="d-flex align-items-center gap-2 fw-medium">
+                <i class="fas fa-check-circle text-success"></i> Fresh Daily
+              </div>
             </div>
-
             <div class="col-6">
-              ✔ Family Owned
+              <div class="d-flex align-items-center gap-2 fw-medium">
+                <i class="fas fa-check-circle text-success"></i> Family Owned
+              </div>
             </div>
-
             <div class="col-6">
-              ✔ Catering
+              <div class="d-flex align-items-center gap-2 fw-medium">
+                <i class="fas fa-check-circle text-success"></i> Event &amp; Office Catering
+              </div>
             </div>
-
             <div class="col-6">
-              ✔ Breakfast & Lunch
+              <div class="d-flex align-items-center gap-2 fw-medium">
+                <i class="fas fa-check-circle text-success"></i> Breakfast &amp; Lunch
+              </div>
             </div>
-
           </div>
+
+          <a href="./cateringDetails.html" target="_blank" class="btn btn-dark rounded-pill px-4 py-2 fw-semibold">
+            Explore Catering Platters <i class="fas fa-arrow-right ms-2"></i>
+          </a>
         </div>
       </div>
     </div>
-
   </section>
 
-  <hr />
+  <!-- Google Reviews Section -->
+  <section id="reviews" class="bg-cream py-5">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="text-danger text-uppercase fw-bold small">Community Love</span>
+        <h2 class="font-serif display-6 fw-bold mt-1">What Our Customers Say</h2>
+        <p class="text-muted mb-0 mt-2">
+          <span class="text-warning">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-stroke"></i>
+          </span>
+          <strong class="ms-2 text-dark">4.4 / 5</strong> based on Google Reviews
+        </p>
+      </div>
 
-  <!-- MAP -->
-  <center>
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3014.142371057927!2d-74.27081082483372!3d40.93454682396306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c303ca71ff7acf%3A0x57747a98d33d1bee!2sMax&#39;s%20Delicatessen!5e0!3m2!1sen!2sus!4v1754152444490!5m2!1sen!2sus"
-      id="map" width="70%" height="350" style="border: 1px solid black" allowfullscreen="" loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"></iframe>
-  </center>
+      <div class="row g-4">
+        <!-- Review 1 -->
+        <div class="col-md-4">
+          <div class="modern-card d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="text-warning small">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <i class="fab fa-google text-muted"></i>
+              </div>
+              <p class="fst-italic text-secondary mb-4">
+                "My husband called this morning to order 8 sandwiches for my niece's first homecoming game at William Patterson. We do not live in the area. He found Max's by searching for delis near her college. Wow! What luck that we found your place! The process of ordering was smooth, the sandwiches were exactly as requested, and they were 100% made with love. Anytime we are in Passaic County, we will definitely come back!"
+              </p>
+            </div>
+            <div class="pt-3 border-top">
+              <h6 class="mb-0 fw-bold">Erin L Kelly</h6>
+              <small class="text-muted">Local Guide Level 5</small>
+            </div>
+          </div>
+        </div>
 
-  <!-- FOOTER -->
-  <footer class="bg-light text-dark py-5 mt-5 border-top">
+        <!-- Review 2 -->
+        <div class="col-md-4">
+          <div class="modern-card d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="text-warning small">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <i class="fab fa-google text-muted"></i>
+              </div>
+              <p class="fst-italic text-secondary mb-4">
+                "loved my roast beef with gravy today thanks guys one of kind sandwich .!!! love the new girl very fast and sufficient and my sandwich was made with love every time since she been there thanks again guys"
+              </p>
+            </div>
+            <div class="pt-3 border-top">
+              <h6 class="mb-0 fw-bold">Carmen LaRosa</h6>
+              <small class="text-muted">Local Guide Level 4</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="col-md-4">
+          <div class="modern-card d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="text-warning small">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <i class="fab fa-google text-muted"></i>
+              </div>
+              <p class="fst-italic text-secondary mb-4">
+                "The owner of the place is very sweet and nice man, he understands hospitality and is the definition of good business owner. The Deli is a staple and back bone of the community, so thank you for the exceptional food and service."
+              </p>
+            </div>
+            <div class="pt-3 border-top">
+              <h6 class="mb-0 fw-bold">Joshua Weis</h6>
+              <small class="text-muted">Local Guide Level 4</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="https://www.google.com/maps/place/Max's+Delicatessen/@40.9345428,-74.2708108,17z/data=!4m8!3m7!1s0x89c303ca71ff7acf:0x57747a98d33d1bee!8m2!3d40.9345428!4d-74.2682359!9m1!1b1!16s%2Fg%2F1tnplymn?entry=ttu&g_ep=EgoyMDI2MTExNy4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank" class="btn btn-outline-dark rounded-pill px-4">
+          <i class="fab fa-google me-2"></i> Read More Reviews on Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gift Card Promo -->
+  <section class="py-5">
     <div class="container">
+      <div class="gift-banner p-4 p-md-5 text-center shadow-sm">
+        <i class="fa-solid fa-gift fa-2x text-danger mb-3"></i>
+        <h3 class="font-serif fw-bold mb-2" style="color: var(--max-brown);">Max’s Deli Gift Cards Available!</h3>
+        <p class="mb-4 mx-auto text-secondary" style="max-width: 600px;">
+          Looking for the perfect gift for coworkers, family, or teachers? Stop by our counter at <strong>1484 Route 23</strong> to pick up a Max’s Delicatessen gift card in any amount.
+        </p>
+        <a href="tel:+19736943163" class="btn btn-danger rounded-pill px-4 py-2 fw-semibold shadow-sm">
+          <i class="fa-solid fa-phone me-2"></i> Call Ahead: (973) 694-3163
+        </a>
+      </div>
+    </div>
+  </section>
 
-      <div class="row text-center text-md-start">
+  <!-- Map Section -->
+  <section class="pb-5">
+    <div class="container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3014.142371057927!2d-74.27081082483372!3d40.93454682396306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c303ca71ff7acf%3A0x57747a98d33d1bee!2sMax&#39;s%20Delicatessen!5e0!3m2!1sen!2sus!4v1754152444490!5m2!1sen!2sus"
+        id="map" class="map-frame" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Max's Delicatessen Location Map"></iframe>
+    </div>
+  </section>
 
-        <!-- Brand / About -->
-        <div class="col-md-4 mb-4">
-          <h5 class="fw-bold">Max’s Deli</h5>
-          <p class="small">
-            Fresh sandwiches, breakfast, salads, catering, and more.
-            Serving Wayne, NJ with quality food and friendly service.
+  <!-- Footer -->
+  <footer class="max-footer pt-5 pb-4 mt-4">
+    <div class="container">
+      <div class="row g-4 text-center text-md-start">
+        <!-- Brand -->
+        <div class="col-md-4">
+          <h5 class="font-serif fw-bold text-white mb-3">Max’s Delicatessen</h5>
+          <p class="small text-secondary mb-3">
+            Fresh sandwiches, breakfast, salads, catering, and more. Serving Wayne, NJ with quality food and friendly service since 1980.
           </p>
-
-          <div>
-            <a href="https://www.facebook.com/profile.php?id=61584419571452" target="_blank" class="text-dark me-3"
-              aria-label="Facebook">
-              <i class="fab fa-facebook-square fa-2x"></i>
+          <div class="d-flex justify-content-center justify-content-md-start gap-3">
+            <a href="https://www.facebook.com/profile.php?id=61584419571452" target="_blank" aria-label="Facebook">
+              <i class="fab fa-facebook fa-lg"></i>
             </a>
-
-            <a href="https://www.instagram.com/themaxsdeli/" target="_blank" class="text-dark me-3"
-              aria-label="Instagram">
-              <i class="fab fa-instagram-square fa-2x"></i>
+            <a href="https://www.instagram.com/themaxsdeli/" target="_blank" aria-label="Instagram">
+              <i class="fab fa-instagram fa-lg"></i>
             </a>
-
-            <a href="https://www.tiktok.com/@maxsdeliwayne" target="_blank" class="text-dark me-3" aria-label="TikTok">
-              <i class="fab fa-youtube-square fa-2x"></i>
+            <a href="https://www.tiktok.com/@maxsdeliwayne" target="_blank" aria-label="TikTok">
+              <i class="fab fa-tiktok fa-lg"></i>
             </a>
           </div>
         </div>
 
-
         <!-- Contact -->
-        <div class="col-md-4 mb-4">
-          <h5 class="fw-bold">Contact Us</h5>
-          <p class="mb-2">
-            <i class="fas fa-envelope me-2"></i>
-            <a href="mailto:themaxsdeli@gmail.com" class="text-dark text-decoration-none">
-              themaxsdeli@gmail.com
-            </a>
+        <div class="col-md-4">
+          <h5 class="fw-bold text-white mb-3">Contact Us</h5>
+          <p class="small mb-2">
+            <i class="fas fa-envelope me-2 text-warning"></i>
+            <a href="mailto:themaxsdeli@gmail.com">themaxsdeli@gmail.com</a>
           </p>
-
-          <p class="mb-2">
-            <i class="fas fa-phone me-2"></i>
-            <a href="tel:+19736943163" class="text-dark text-decoration-none">
-              (973) 694-3163
-            </a>
+          <p class="small mb-2">
+            <i class="fas fa-phone me-2 text-warning"></i>
+            <a href="tel:+19736943163">(973) 694-3163</a>
           </p>
-
-          <p class="mb-2">
-            <i class="fas fa-fax me-2"></i>
+          <p class="small mb-2">
+            <i class="fas fa-fax me-2 text-warning"></i>
             973-694-4690
           </p>
-
-          <p>
-            <i class="fas fa-map-marker-alt me-2"></i>
-            1484 Route 23<br>
-            Wayne, NJ 07470
+          <p class="small mb-0">
+            <i class="fas fa-map-marker-alt me-2 text-warning"></i>
+            1484 Route 23, Wayne, NJ 07470
           </p>
         </div>
 
-
-        <!-- Hours / Ordering -->
-        <div class="col-md-4 mb-4">
-          <h5 class="fw-bold">Visit Us</h5>
-
-          <p class="mb-2">
-            <i class="fas fa-clock me-2"></i>
-            Mon - Fri: 6:00 AM - 5:00 PM
+        <!-- Hours -->
+        <div class="col-md-4">
+          <h5 class="fw-bold text-white mb-3">Hours &amp; Delivery</h5>
+          <p class="small mb-1">
+            <i class="fas fa-clock me-2 text-warning"></i>Mon – Fri: 6:00 AM – 5:00 PM
           </p>
-
-          <p class="mb-3">
-            <i class="fas fa-clock me-2"></i>
-            Sat: 7:00 AM - 3:00 PM
+          <p class="small mb-3">
+            <i class="fas fa-clock me-2 text-warning"></i>Sat: 7:00 AM – 3:00 PM
           </p>
+          <div class="d-flex flex-wrap justify-content-center justify-content-md-start gap-2">
+            <a href="https://grubhub.com/restaurant/maxs-delicatessen-1484-nj-23-wayne/15067224" target="_blank" class="delivery-badge-btn bg-white" title="Grubhub">
+              <img src="./img/GrubHub.png" alt="Grubhub" style="height: 20px;" />
+            </a>
+            <a href="https://www.order.store/store/maxs-delicatessen-1484-new-jersey-23/a7KoXjPyWLquJHBzbHyqpg" target="_blank" class="delivery-badge-btn bg-white" title="UberEats">
+              <img src="./img/uberEats.png" alt="UberEats" style="height: 20px;" />
+            </a>
+            <a href="YOUR_DOORDASH_URL_HERE" target="_blank" class="delivery-badge-btn bg-white" title="DoorDash">
+              <img src="./img/DoorDash.png" alt="DoorDash" style="height: 20px;" />
+            </a>
+          </div>
         </div>
       </div>
 
-      <!-- Footer Hours & Online Ordering -->
-      <div class="col-md-12 mb-12 text-center">
-        <h5 class="fw-bold">Order for Delivery</h5>
-        <p class="small text-muted mb-3">Order directly from our partners:</p>
+      <hr class="border-secondary my-4 opacity-25" />
 
-        <div class="delivery-links-wrapper w-100 mt-3">
-          <a href="https://grubhub.com/restaurant/maxs-delicatessen-1484-nj-23-wayne/15067224" target="_blank"
-            class="delivery-badge-btn me-2 mb-2" title="Order on Grubhub">
-            GrubHub:- > <img src="./img/GrubHub.png" alt="Grubhub">
-          </a>
-          <a href="https://www.order.store/store/maxs-delicatessen-1484-new-jersey-23/a7KoXjPyWLquJHBzbHyqpg"
-            target="_blank" class="delivery-badge-btn me-2 mb-2" title="Order on UberEats">
-            UberEats:- > <img src="./img/uberEats.png" alt="UberEats">
-          </a>
-          <a href="YOUR_DOORDASH_URL_HERE" target="_blank" class="delivery-badge-btn mb-2" title="Order on DoorDash">
-            DoorDash:- > <img src="./img/DoorDash.png" alt="DoorDash">
-          </a>
-        </div>
-
-        <hr>
-
-        <div class="text-center py-2">
-          <p class="small mb-1 text-muted">
-            © 2026 Max’s Deli | Fresh Food • Catering • Online Ordering
-          </p>
-          <p class="small mb-0 text-muted developer-sig">
-            Developed with ❤️ by Sam C
-          </p>
-          <p class="small mb-1 text-muted">© 2026 Max's Web Templates. All Rights Reserved.</p>
-        </div>
-
+      <div class="text-center small text-secondary">
+        <p class="mb-1">© 2027 Max’s Deli | Fresh Food • Catering • Online Ordering</p>
+        <p class="mb-1 developer-sig">Developed with ❤️ by Sam C</p>
+        <p class="mb-0">© 2027 Max's Web Templates. All Rights Reserved.</p>
       </div>
+    </div>
   </footer>
 
+  <!-- Scroll to Top -->
   <button id="scrollToggleBtn" aria-label="Scroll to Top" title="Back to Top">
     <i class="fas fa-arrow-up"></i>
   </button>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>

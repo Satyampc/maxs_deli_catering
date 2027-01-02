@@ -4,515 +4,474 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Max's Delicatessen | Breakfast, Lunch & Catering | Wayne, NJ</title>
-  <link rel="icon" href="img/max_deli_logo.png" />
-  <link rel="stylesheet" href="./style.css" />
-  <script src="./script.js" defer></script>
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
-  <script src="https://kit.fontawesome.com/863a30ca91.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <!-- Bootstrap 5 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Catering Menu &amp; Platters | Max's Delicatessen | Wayne, NJ</title>
+  <meta name="description"
+    content="Party subs, sandwich platters, salad trays, and hot Italian catering in Wayne, NJ from Max's Delicatessen. Call (973) 694-3163 to book." />
+  <link rel="icon" href="./img/max_deli_logo.png" />
 
-  <!-- Bootstrap 5 JS (for navbar toggler) -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Shared Styles & Script -->
+  <link rel="stylesheet" href="./style.css?v=2.0" />
+  <script src="./script.js" defer></script>
+
 </head>
 
 <body>
 
- <!-- Updated Navbar Structure -->
-<nav class="navbar navbar-expand-lg fixed-top">
-  <div class="container-fluid px-4">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top max-navbar py-2">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="./index.html">
+        <img src="./img/max_deli_logo.png" alt="Max’s Deli Logo" height="46" class="me-2 rounded-circle" />
+        <span class="font-serif fst-italic fs-4">Max’s Delicatessen</span>
+      </a>
 
-    <!-- Left: Logo and Brand -->
-    <a class="navbar-brand d-flex align-items-center" href="./index.html">
-      <img src="./img/max_deli_logo.png" alt="Max’s Deli Logo" height="48" class="me-2">
-      <span class="fst-italic">Max’s Delicatessen</span>
-    </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+        aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-    <!-- Mobile Menu Toggle Button -->
-    <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <!-- Right Menu Links -->
-    <div class="navbar-brand collapse navbar-collapse justify-content-end" id="navbarContent">
-      <ul class="navbar-nav align-items-center gap-2 mt-3 mt-lg-0">
-        <li class="nav-item me-3">
-          <a class="nav-link active" href="./index.html"><i class="fas fa-sm fa-home"></i></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" target="_blank" href="https://themaxsdeli.cloveronline.com/menu/all">Menu</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active" target="_blank" href="./dailySpecial.html">
-            <span class="flashing-banner badge bg-danger text-white">
-              🔥 Daily Specials!! 🔥
-            </span>
-          </a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active d-inline-flex align-items-center gap-1" href="./webTemplates.html">
-            <span class="badge bg-danger rounded-pill ms-1" style="font-size: 0.65rem; vertical-align: middle;">NEW</span>
-            <span>Web Templates</span>
-          </a>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
-
-  <div class="container p-5 my-5">
-    <div class="row">
-      <div class="col-lg-8 mx-auto">
-        <div class="card shadow-lg border-0 rounded-3">
-          <div class="card-body p-4">
-            <h2 class="text-center mb-4">Catering Menu</h2>
-
-            <!-- Cold Section -->
-            <h4 class="text-primary border-bottom pb-2 mb-3">Cold Sandwiches & Platters</h4>
-            <ul class="list-group mb-4">
-              <li class="list-group-item d-flex justify-content-between">
-                Cold Cut Platter & Sandwich <span class="fw-bold">$10.25 / person </span>
-              </li>
-              <li class="list-group-item d-flex justify-content-between">
-                Assorted Sandwich Platter <span class="fw-bold">$13.95 / person</span>
-              </li>
-              <li class="list-group-item d-flex justify-content-between">
-                Combination Salad <span class="fw-bold">$13.95 / person</span>
-              </li>
-              <li class="list-group-item d-flex justify-content-between">
-                6 ft / 4 ft / 3 ft Subs <span class="fw-bold">$22.50 / ft</span>
-              </li>
-              <li class="list-group-item d-flex justify-content-between">
-                Roast Beef Subs/ Chicken Cutlet Subs <span class="fw-bold">$24.95 / ft</span>
-              </li>
-              <li class="list-group-item">
-                Salads are priced per pound.
-              </li>
-              <li class="list-group-item text-center ">
-                <em>Utensils, serving spoons, tongs & Add-ons available upon request
-                  <strong><i>(additional fee may apply).</i></strong></em><br>
-                  <i><p>Any Wraps on party platters add. $0.99</p></i>
-              </li>
-        
-            </ul>
-
-          </div>
-        </div>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://themaxsdeli.cloveronline.com/menu/all" target="_blank">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./dailySpecial.html" target="_blank">
+              <span class="badge bg-danger rounded-pill px-2 py-1 flashing-banner">Daily Specials</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link d-inline-flex align-items-center gap-1" href="./webTemplates.html">
+              <span class="badge bg-danger rounded-pill" style="font-size: 0.65rem;">NEW</span>
+              <span>Web Templates</span>
+            </a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-danger rounded-pill px-4 fw-semibold shadow-sm" href="tel:+19736943163">
+              <i class="fa-solid fa-phone me-1"></i> Book Catering
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
-  </div>
+  </nav>
 
+  <!-- Hero -->
+  <header class="catering-hero text-center">
+    <div class="container">
+      <span class="badge rounded-pill px-3 py-2 mb-3 text-uppercase fw-semibold"
+        style="background: rgba(193, 18, 31, 0.9); letter-spacing: 1px;">
+        Offices • Events • Family Gatherings
+      </span>
+      <h1 class="display-4 font-serif fw-bold mb-3">Max’s Catering Menu</h1>
+      <p class="lead text-light opacity-75 mx-auto mb-4" style="max-width: 660px;">
+        Party subs, sandwich platters, fresh deli salads, and hot Italian trays made fresh in Wayne, NJ.
+      </p>
 
-  <div class="container my-5">
-    <h2 class="text-center mb-5">Our Catering Options</h2>
-    <div class="row justify-content-center g-4">
-
-      <!-- First Row (3 cards) -->
-      <div class="col-md-4">
-        <div class="card h-100 shadow-sm">
-          <img src="img/Cold Sandwich Platter.jpeg" class="card-img-top" alt="Cold Sandwiches">
-          <div class="card-body text-center">
-            <h5 class="card-title">Cold Sandwich Platters</h5>
-            <p class="card-text">Freshly made assorted sandwiches perfect for any event.</p>
-          </div>
-        </div>
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <a href="#platters" class="btn btn-danger rounded-pill px-4">Platters &amp; Subs</a>
+        <a href="#salads-apps" class="btn btn-outline-light rounded-pill px-4">Salads &amp; Appetizers</a>
+        <a href="#hot-buffet" class="btn btn-outline-light rounded-pill px-4">Hot Buffet Trays</a>
       </div>
-
-      <div class="col-md-4">
-        <div class="card h-100 shadow-sm">
-          <img src="img/HOt Trays.jpg" class="card-img-top" alt="Hot Trays">
-          <div class="card-body text-center">
-            <h5 class="card-title">Hot Trays</h5>
-            <p class="card-text">Delicious hot entrées served in full or half trays.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card h-100 shadow-sm">
-          <img src="img/Mix_Salad_Platter_Ranch.jpeg" class="card-img-top" alt="Salads">
-          <div class="card-body text-center">
-            <h5 class="card-title">Mixed Veggie Salad</h5>
-            <p class="card-text">A fresh mix of julienned vegetables, served with a side of creamy ranch dressing.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Second Row (2 cards) -->
-      <div class="col-md-5">
-        <div class="card h-100 shadow-sm">
-          <img src="img/Chicken_Skeewers.jpeg" class="card-img-top" alt="Party Subs">
-          <div class="card-body text-center">
-            <h5 class="card-title">Chicken Skewers Cater Tray - $75</h5>
-            <p class="card-text">(15 skewers) Tender grilled chicken breast marinated,
-              in our house blend of herbs and spices, and speared in a bamboo skewer and grilled to perfection.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-5">
-        <div class="card h-100 shadow-sm">
-          <img src="img/Comb_Assorted_Platter.jpeg" class="card-img-top" alt="Combination Platters">
-          <div class="card-body text-center">
-            <h5 class="card-title">Combination / Assorted Platters</h5>
-            <p class="card-text">Mix of sandwiches, salads, and more customized to your party size.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Third Row (1 centered card) -->
-      <div class="col-md-6">
-        <div class="card h-100 shadow-sm">
-          <img src="img/Utencils_Party Setup.jpg" class="card-img-top" alt="Utensils">
-          <div class="card-body text-center">
-            <h5 class="card-title">All-Inclusive Catering</h5>
-            <p class="card-text">We provide utensils, plates, and everything you need for your event.
-              <strong><i>(additional fee may apply).</i></strong>
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!DOCTYPE html>
-      <html lang="en">
-
-      <head>
-        <meta charset="UTF-8">
-        <title>Catering Menu</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-      </head>
-
-      <body>
-        <div class="container my-5">
-
-          <!-- Section: Salad Platters -->
-          <div class="card mb-4">
-            <div class="card-header bg-success text-white">
-              <h4 class="mb-0">Salad Platters</h4>
-            </div>
-            <div class="card-body">
-              <div class="row mb-2">
-                <div class="col">Macaroni Salad</div>
-                <div class="col text-end">$5.99/LB</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">Potato Salad</div>
-                <div class="col text-end">$5.99/LB</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">
-                  Italian Pasta Salad <br>
-                  <small class="text-muted">Bell peppers, pepperoncini, cherry tomatoes, red onion, salami,
-                    black olives, fresh mozzarella, parmesan cheese.</small>
-                </div>
-                <div class="col text-end">$12.99/LB</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">Antipasto Salad</div>
-                <div class="col text-end">$40</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">Cranberry Walnut Salad</div>
-                <div class="col text-end">$40</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">Garden Salad</div>
-                <div class="col text-end">$50</div>
-              </div>
-              <div class="row">
-                <div class="col">Caesar Salad</div>
-                <div class="col text-end">$50</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Section: Cold Appetizers -->
-          <div class="card mb-4">
-            <div class="card-header bg-primary text-white">
-              <h4 class="mb-0">Cold Appetizers Platters</h4>
-            </div>
-            <div class="card-body">
-              <div class="row mb-2">
-                <div class="col">Roasted Peppers with Fresh Mozzarella</div>
-                <div class="col text-end">$40</div>
-              </div>
-              <div class="row">
-                <div class="col">Meat & Cheese Board <br><small class="text-muted">Premium meats and cheese</small>
-                </div>
-                <div class="col text-end">$50</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Section: Party Platters -->
-          <div class="card mb-4">
-            <div class="card-header bg-warning text-dark">
-              <h4 class="mb-0">Party Platters</h4>
-            </div>
-            <div class="card-body">
-              <div class="row mb-2">
-                <div class="col">By The Foot <br><small class="text-muted">Minimum 3 feet. 3 feet serves ~ 12
-                    people.</small></div>
-                <div class="col text-end">$20/FT</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">French Fries</div>
-                <div class="col text-end">$30</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">Chicken Fingers <br><small class="text-muted">25 pieces</small></div>
-                <div class="col text-end">$45</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col">Mozzarella Sticks <br><small class="text-muted">40 pieces</small></div>
-                <div class="col text-end">$40</div>
-              </div>
-              <div class="row">
-                <div class="col">Buffalo Wings <br><small class="text-muted">30 pieces</small></div>
-                <div class="col text-end">$45</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Section Italian -->
-          <div class="card mb-4">
-            <div class="card-header bg-danger text-white">
-              <h4 class="mb-0">Hot Selection</h4>
-              <small>Choose Any 1 Pasta Dish & 2 Meat or Chicken Dishes for Your Hot & Cold Buffet</small>
-            </div>
-            <div class="card-body">
-              <div class="row fw-bold border-bottom pb-2 mb-2">
-                <div class="col-6">Dish</div>
-                <div class="col-3 text-end">Half Tray</div>
-                <div class="col-3 text-end">Full Tray</div>
-              </div>
-
-              <!-- Meat / Chicken Dishes -->
-              <div class="row mb-2">
-                <div class="col-6">Chicken Parm</div>
-                <div class="col-3 text-end">$50</div>
-                <div class="col-3 text-end">$90</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Chicken Francese</div>
-                <div class="col-3 text-end">$60</div>
-                <div class="col-3 text-end">$110</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Chicken Murphy <br><small class="text-muted">Mushrooms, hot or sweet peppers, onions
-                    in white wine sauce</small></div>
-                <div class="col-3 text-end">$60</div>
-                <div class="col-3 text-end">$110</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Chicken Marsala <br><small class="text-muted">Mushrooms, marsala wine sauce</small>
-                </div>
-                <div class="col-3 text-end">$60</div>
-                <div class="col-3 text-end">$110</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Italian Meatballs<br><small class="text-muted">20 pieces half tray</small></div>
-                <div class="col-3 text-end">$55</div>
-                <div class="col-3 text-end">$100</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Sausage, Peppers & Onions</div>
-                <div class="col-3 text-end">$60</div>
-                <div class="col-3 text-end">$110</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Eggplant Parm</div>
-                <div class="col-3 text-end">$50</div>
-                <div class="col-3 text-end">$90</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Eggplant Rollatini</div>
-                <div class="col-3 text-end">$50</div>
-                <div class="col-3 text-end">$90</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Stuffed Mushroom <br><small class="text-muted">Homemade breadcrumb stuffing</small>
-                </div>
-                <div class="col-3 text-end">$50</div>
-                <div class="col-3 text-end">$90</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Broccoli Rabe <br><small class="text-muted">Sautéed in garlic and olive oil</small>
-                </div>
-                <div class="col-3 text-end">$50</div>
-                <div class="col-3 text-end">$90</div>
-              </div>
-
-              <!-- Pasta Dishes -->
-              <div class="row mt-4">
-                <div class="col-12">
-                  <h5 class="text-decoration-underline">Pasta Dishes</h5>
-                </div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Cavatelli & Broccoli</div>
-                <div class="col-3 text-end">$55</div>
-                <div class="col-3 text-end">$10</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Pasta with Vodka Sauce</div>
-                <div class="col-3 text-end">$50</div>
-                <div class="col-3 text-end">$100</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Pasta with Tomato Sauce</div>
-                <div class="col-3 text-end">$40</div>
-                <div class="col-3 text-end">$85</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Lasagna</div>
-                <div class="col-3 text-end">$55</div>
-                <div class="col-3 text-end">$100<small> + $10 (additional meat)</small></div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Stuffed Shells</div>
-                <div class="col-3 text-end">$55</div>
-                <div class="col-3 text-end">$100</div>
-              </div>
-              <div class="row mb-2">
-                <div class="col-6">Baked Ziti</div>
-                <div class="col-3 text-end">$55</div>
-                <div class="col-3 text-end">$100</div>
-              </div>
-            </div>
-          </div>
-
-
-        </div>
-
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-      </body>
-
-      </html>
-
-
     </div>
-  </div>
+  </header>
 
+  <main class="container py-5">
+
+<!-- Quick Catering Estimator -->
+    <section id="estimator" class="estimator-box p-4 p-md-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="text-danger text-uppercase fw-bold small">Planning Ahead</span>
+          <h2 class="font-serif fw-bold mt-1 mb-2" style="color: var(--max-brown);">Quick Platter Estimator</h2>
+          <p class="text-secondary mb-0">
+            Get a rough starting estimate for cold sandwich/cut platters before calling our counter to finalize trays and dietary requests.
+          </p>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label for="guestCount" class="form-label fw-semibold small">Estimated Guests</label>
+              <input type="number" id="guestCount" class="form-control" min="5" max="300" value="20" />
+            </div>
+            <div class="col-sm-6">
+              <label for="platterTier" class="form-label fw-semibold small">Platter Option</label>
+              <select id="platterTier" class="form-select">
+                <option value="10.25">Cold Cut Platter ($10.25/person)</option>
+                <option value="13.95" selected>Assorted Sandwich Platter ($13.95/person)</option>
+              </select>
+            </div>
+            <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-1">
+              <div>
+                <small class="text-muted d-block">Estimated Subtotal</small>
+                <strong id="estimateTotal" class="fs-3 text-danger">$279.00</strong>
+              </div>
+              <a href="tel:+19736943163" class="btn btn-danger rounded-pill px-4 fw-semibold">
+                <i class="fa-solid fa-phone me-2"></i> Call to Confirm
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Featured Platter Gallery -->
+    <section id="platters" class="mb-5">
+      <div class="text-center mb-4">
+        <span class="text-danger text-uppercase fw-bold small">Signature Spreads</span>
+        <h2 class="font-serif display-6 fw-bold mt-1">Our Catering Options</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card catering-card h-100">
+            <img src="./img/Cold Sandwich Platter.jpeg" class="catering-card-img" alt="Cold Sandwich Platters" />
+            <div class="card-body">
+              <h3 class="h5 fw-bold">Cold Sandwich Platters</h3>
+              <p class="text-muted small mb-0">Freshly made assorted sandwiches perfect for meetings, showers, and game days.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card catering-card h-100">
+            <img src="./img/HOt Trays.jpg" class="catering-card-img" alt="Hot Trays" />
+            <div class="card-body">
+              <h3 class="h5 fw-bold">Hot Trays</h3>
+              <p class="text-muted small mb-0">Classic Italian entrées and pasta dishes available in half or full trays.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card catering-card h-100">
+            <img src="./img/Mix_Salad_Platter_Ranch.jpeg" class="catering-card-img" alt="Mixed Veggie Salad" />
+            <div class="card-body">
+              <h3 class="h5 fw-bold">Mixed Veggie Salad</h3>
+              <p class="text-muted small mb-0">Crisp julienned vegetables served with a side of creamy ranch dressing.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card catering-card h-100">
+            <img src="./img/Chicken_Skeewers.jpeg" class="catering-card-img" alt="Chicken Skewers Catering Tray" />
+            <div class="card-body d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h3 class="h5 fw-bold mb-0">Chicken Skewers Tray</h3>
+                  <span class="badge bg-danger rounded-pill fs-6">$75</span>
+                </div>
+                <p class="text-muted small mb-0">
+                  15 skewers of house-marinated grilled chicken breast on bamboo skewers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card catering-card h-100">
+            <img src="./img/Comb_Assorted_Platter.jpeg" class="catering-card-img" alt="Combination Assorted Platters" />
+            <div class="card-body">
+              <h3 class="h5 fw-bold">Combination / Assorted Platters</h3>
+              <p class="text-muted small mb-0">Custom mix of sandwiches, wraps, and salads tailored to your guest count.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="card catering-card">
+            <div class="row g-0 align-items-center">
+              <div class="col-md-5">
+                <img src="./img/Utencils_Party Setup.jpg" class="catering-card-img h-100" style="min-height: 210px;" alt="All-Inclusive Catering Setup" />
+              </div>
+              <div class="col-md-7 p-4">
+                <span class="badge bg-dark mb-2">Event Setup</span>
+                <h3 class="h4 fw-bold">All-Inclusive Catering</h3>
+                <p class="text-muted mb-2">
+                  Utensils, plates, serving spoons, tongs, and add-ons available upon request <em>(additional fee may apply)</em>. Wraps on party platters add <strong>$0.99</strong>.
+                </p>
+                <a href="tel:+19736943163" class="btn btn-danger rounded-pill px-4 fw-semibold">
+                  <i class="fa-solid fa-phone me-2"></i> Call (973) 694-3163 to Order
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cold Sandwiches & Party Subs -->
+    <section class="mb-5">
+      <div class="menu-section-card">
+        <div class="menu-section-header bg-dark">
+          <h2 class="h4 mb-0">Cold Sandwiches, Platters &amp; Party Subs</h2>
+        </div>
+        <div class="p-4">
+          <div class="menu-row">
+            <span>Cold Cut Platter &amp; Sandwich</span>
+            <strong class="text-danger">$10.25 / person</strong>
+          </div>
+          <div class="menu-row">
+            <span>Assorted Sandwich Platter</span>
+            <strong class="text-danger">$13.95 / person</strong>
+          </div>
+          <div class="menu-row">
+            <span>Combination Salad</span>
+            <strong class="text-danger">$13.95 / person</strong>
+          </div>
+          <div class="menu-row">
+            <span>3 ft / 4 ft / 6 ft Subs</span>
+            <strong class="text-danger">$22.50 / ft</strong>
+          </div>
+          <div class="menu-row">
+            <span>Roast Beef Subs / Chicken Cutlet Subs</span>
+            <strong class="text-danger">$24.95 / ft</strong>
+          </div>
+          <div class="alert alert-light border mt-3 mb-0 small text-muted">
+            Note: Salads are priced per pound unless listed as a tray. Wraps on party platters add <strong>$0.99</strong>. Please confirm sub-per-foot rates when ordering.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Salads & Cold Appetizers -->
+    <section id="salads-apps" class="row g-4 mb-5">
+      <div class="col-lg-6">
+        <div class="menu-section-card h-100">
+          <div class="menu-section-header bg-success">
+            <h2 class="h4 mb-0">Salad Platters</h2>
+          </div>
+          <div class="p-4">
+            <div class="menu-row"><span>Macaroni Salad</span><strong>$5.99 / lb</strong></div>
+            <div class="menu-row"><span>Potato Salad</span><strong>$5.99 / lb</strong></div>
+            <div class="menu-row">
+              <div>
+                <div>Italian Pasta Salad</div>
+                <small class="text-muted">Bell peppers, pepperoncini, cherry tomatoes, red onion, salami, black olives, fresh mozzarella, parmesan.</small>
+              </div>
+              <strong>$12.99 / lb</strong>
+            </div>
+            <div class="menu-row"><span>Antipasto Salad</span><strong>$40</strong></div>
+            <div class="menu-row"><span>Cranberry Walnut Salad</span><strong>$40</strong></div>
+            <div class="menu-row"><span>Garden Salad</span><strong>$50</strong></div>
+            <div class="menu-row"><span>Caesar Salad</span><strong>$50</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="d-flex flex-column gap-4 h-100">
+          <div class="menu-section-card">
+            <div class="menu-section-header bg-primary">
+              <h2 class="h4 mb-0">Cold Appetizer Platters</h2>
+            </div>
+            <div class="p-4">
+              <div class="menu-row"><span>Roasted Peppers with Fresh Mozzarella</span><strong>$40</strong></div>
+              <div class="menu-row">
+                <div>
+                  <div>Meat &amp; Cheese Board</div>
+                  <small class="text-muted">Premium deli meats and cheeses</small>
+                </div>
+                <strong>$50</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-section-card flex-grow-1">
+            <div class="menu-section-header text-dark" style="background: #e9b44c;">
+              <h2 class="h4 mb-0">Party Platters</h2>
+            </div>
+            <div class="p-4">
+              <div class="menu-row">
+                <div>
+                  <div>Subs By The Foot</div>
+                  <small class="text-muted">Minimum 3 ft (3 ft serves ~12 guests)</small>
+                </div>
+                <strong>$20 / ft</strong>
+              </div>
+              <div class="menu-row"><span>French Fries</span><strong>$30</strong></div>
+              <div class="menu-row"><span>Chicken Fingers <small class="text-muted">(25 pcs)</small></span><strong>$45</strong></div>
+              <div class="menu-row"><span>Mozzarella Sticks <small class="text-muted">(40 pcs)</small></span><strong>$40</strong></div>
+              <div class="menu-row"><span>Buffalo Wings <small class="text-muted">(30 pcs)</small></span><strong>$45</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hot Buffet Selection -->
+    <section id="hot-buffet" class="mb-5">
+      <div class="menu-section-card">
+        <div class="menu-section-header" style="background: #c1121f;">
+          <h2 class="h4 mb-0">Hot Selection (Half &amp; Full Trays)</h2>
+          <small class="opacity-90">Choose any 1 pasta dish &amp; 2 meat or chicken dishes for your hot &amp; cold buffet</small>
+        </div>
+        <div class="p-4">
+          <div class="tray-grid-head fw-bold text-muted small text-uppercase">
+            <div>Dish</div>
+            <div class="text-end">Half Tray</div>
+            <div class="text-end">Full Tray</div>
+          </div>
+
+          <div class="tray-grid-row"><div>Chicken Parm</div><div class="text-end fw-semibold">$50</div><div class="text-end fw-semibold">$90</div></div>
+          <div class="tray-grid-row"><div>Chicken Francese</div><div class="text-end fw-semibold">$60</div><div class="text-end fw-semibold">$110</div></div>
+          <div class="tray-grid-row">
+            <div>Chicken Murphy <small class="d-block text-muted">Mushrooms, hot/sweet peppers, onions in white wine sauce</small></div>
+            <div class="text-end fw-semibold">$60</div><div class="text-end fw-semibold">$110</div>
+          </div>
+          <div class="tray-grid-row">
+            <div>Chicken Marsala <small class="d-block text-muted">Mushrooms, marsala wine sauce</small></div>
+            <div class="text-end fw-semibold">$60</div><div class="text-end fw-semibold">$110</div>
+          </div>
+          <div class="tray-grid-row">
+            <div>Italian Meatballs <small class="d-block text-muted">20 pcs half tray</small></div>
+            <div class="text-end fw-semibold">$55</div><div class="text-end fw-semibold">$100</div>
+          </div>
+          <div class="tray-grid-row"><div>Sausage, Peppers &amp; Onions</div><div class="text-end fw-semibold">$60</div><div class="text-end fw-semibold">$110</div></div>
+          <div class="tray-grid-row"><div>Eggplant Parm</div><div class="text-end fw-semibold">$50</div><div class="text-end fw-semibold">$90</div></div>
+          <div class="tray-grid-row"><div>Eggplant Rollatini</div><div class="text-end fw-semibold">$50</div><div class="text-end fw-semibold">$90</div></div>
+          <div class="tray-grid-row">
+            <div>Stuffed Mushrooms <small class="d-block text-muted">Homemade breadcrumb stuffing</small></div>
+            <div class="text-end fw-semibold">$50</div><div class="text-end fw-semibold">$90</div>
+          </div>
+          <div class="tray-grid-row">
+            <div>Broccoli Rabe <small class="d-block text-muted">Sautéed in garlic and olive oil</small></div>
+            <div class="text-end fw-semibold">$50</div><div class="text-end fw-semibold">$90</div>
+          </div>
+
+          <h3 class="h5 fw-bold mt-4 mb-2 text-danger">Pasta Dishes</h3>
+          <div class="tray-grid-row"><div>Cavatelli &amp; Broccoli</div><div class="text-end fw-semibold">$55</div><div class="text-end fw-semibold">$100</div></div>
+          <div class="tray-grid-row"><div>Pasta with Vodka Sauce</div><div class="text-end fw-semibold">$50</div><div class="text-end fw-semibold">$100</div></div>
+          <div class="tray-grid-row"><div>Pasta with Tomato Sauce</div><div class="text-end fw-semibold">$40</div><div class="text-end fw-semibold">$85</div></div>
+          <div class="tray-grid-row">
+            <div>Lasagna</div>
+            <div class="text-end fw-semibold">$55</div>
+            <div class="text-end fw-semibold">$100 <small class="text-muted fw-normal">(+$10 meat)</small></div>
+          </div>
+          <div class="tray-grid-row"><div>Stuffed Shells</div><div class="text-end fw-semibold">$55</div><div class="text-end fw-semibold">$100</div></div>
+          <div class="tray-grid-row"><div>Baked Ziti</div><div class="text-end fw-semibold">$55</div><div class="text-end fw-semibold">$100</div></div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
 
   <!-- Google Map -->
-  <div class="container text-center mb-5">
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3014.142371057927!2d-74.27081082483372!3d40.93454682396306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c303ca71ff7acf%3A0x57747a98d33d1bee!2sMax&#39;s%20Delicatessen!5e0!3m2!1sen!2sus!4v1754152444490!5m2!1sen!2sus"
-      id="map" width="70%" height="350" style="border: 1px solid black" allowfullscreen="" loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"></iframe>
-  </div>
-
-  <!-- FOOTER -->
-  <footer class="bg-light text-dark py-5 mt-5 border-top">
+  <section class="pb-5">
     <div class="container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3014.142371057927!2d-74.27081082483372!3d40.93454682396306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c303ca71ff7acf%3A0x57747a98d33d1bee!2sMax&#39;s%20Delicatessen!5e0!3m2!1sen!2sus!4v1754152444490!5m2!1sen!2sus"
+        id="map" class="map-frame" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Max's Delicatessen Location Map"></iframe>
+    </div>
+  </section>
 
-      <div class="row text-center text-md-start">
-
-        <!-- Brand / About -->
-        <div class="col-md-4 mb-4">
-          <h5 class="fw-bold">Max’s Deli</h5>
-          <p class="small">
-            Fresh sandwiches, breakfast, salads, catering, and more.
-            Serving Wayne, NJ with quality food and friendly service.
+  <!-- Footer -->
+  <footer class="max-footer pt-5 pb-4 mt-4">
+    <div class="container">
+      <div class="row g-4 text-center text-md-start">
+        <div class="col-md-4">
+          <h5 class="font-serif fw-bold text-white mb-3">Max’s Delicatessen</h5>
+          <p class="small text-secondary mb-3">
+            Fresh sandwiches, breakfast, salads, catering, and more. Serving Wayne, NJ with quality food and friendly service since 1980.
           </p>
-
-          <div>
-            <a href="https://www.facebook.com/profile.php?id=61584419571452" target="_blank" class="text-dark me-3"
-              aria-label="Facebook">
-              <i class="fab fa-facebook-square fa-2x"></i>
+          <div class="d-flex justify-content-center justify-content-md-start gap-3">
+            <a href="https://www.facebook.com/profile.php?id=61584419571452" target="_blank" aria-label="Facebook">
+              <i class="fab fa-facebook fa-lg"></i>
             </a>
-
-            <a href="https://www.instagram.com/themaxsdeli/" target="_blank" class="text-dark me-3"
-              aria-label="Instagram">
-              <i class="fab fa-instagram-square fa-2x"></i>
+            <a href="https://www.instagram.com/themaxsdeli/" target="_blank" aria-label="Instagram">
+              <i class="fab fa-instagram fa-lg"></i>
             </a>
-
-            <a href="https://www.tiktok.com/@maxsdeliwayne" target="_blank" class="text-dark me-3" aria-label="TikTok">
-              <i class="fab fa-youtube-square fa-2x"></i>
+            <a href="https://www.tiktok.com/@maxsdeliwayne" target="_blank" aria-label="TikTok">
+              <i class="fab fa-tiktok fa-lg"></i>
             </a>
           </div>
         </div>
 
-
-        <!-- Contact -->
-        <div class="col-md-4 mb-4">
-          <h5 class="fw-bold">Contact Us</h5>
-          <p class="mb-2">
-            <i class="fas fa-envelope me-2"></i>
-            <a href="mailto:themaxsdeli@gmail.com" class="text-dark text-decoration-none">
-              themaxsdeli@gmail.com
-            </a>
+        <div class="col-md-4">
+          <h5 class="fw-bold text-white mb-3">Contact Us</h5>
+          <p class="small mb-2">
+            <i class="fas fa-envelope me-2 text-warning"></i>
+            <a href="mailto:themaxsdeli@gmail.com">themaxsdeli@gmail.com</a>
           </p>
-
-          <p class="mb-2">
-            <i class="fas fa-phone me-2"></i>
-            <a href="tel:+19736943163" class="text-dark text-decoration-none">
-              (973) 694-3163
-            </a>
+          <p class="small mb-2">
+            <i class="fas fa-phone me-2 text-warning"></i>
+            <a href="tel:+19736943163">(973) 694-3163</a>
           </p>
-
-          <p class="mb-2">
-            <i class="fas fa-fax me-2"></i>
+          <p class="small mb-2">
+            <i class="fas fa-fax me-2 text-warning"></i>
             973-694-4690
           </p>
-
-          <p>
-            <i class="fas fa-map-marker-alt me-2"></i>
-            1484 Route 23<br>
-            Wayne, NJ 07470
+          <p class="small mb-0">
+            <i class="fas fa-map-marker-alt me-2 text-warning"></i>
+            1484 Route 23, Wayne, NJ 07470
           </p>
         </div>
 
-
-        <!-- Hours / Ordering -->
-        <div class="col-md-4 mb-4">
-          <h5 class="fw-bold">Visit Us</h5>
-
-          <p class="mb-2">
-            <i class="fas fa-clock me-2"></i>
-            Mon - Fri: 6:00 AM - 5:00 PM
+        <div class="col-md-4">
+          <h5 class="fw-bold text-white mb-3">Hours &amp; Delivery</h5>
+          <p class="small mb-1">
+            <i class="fas fa-clock me-2 text-warning"></i>Mon – Fri: 6:00 AM – 5:00 PM
           </p>
-
-          <p class="mb-3">
-            <i class="fas fa-clock me-2"></i>
-            Sat: 7:00 AM - 3:00 PM
+          <p class="small mb-3">
+            <i class="fas fa-clock me-2 text-warning"></i>Sat: 7:00 AM – 3:00 PM
           </p>
+          <div class="d-flex flex-wrap justify-content-center justify-content-md-start gap-2">
+            <a href="https://grubhub.com/restaurant/maxs-delicatessen-1484-nj-23-wayne/15067224" target="_blank" class="delivery-badge-btn bg-white" title="Grubhub">
+              <img src="./img/GrubHub.png" alt="Grubhub" style="height: 20px;" />
+            </a>
+            <a href="https://www.order.store/store/maxs-delicatessen-1484-new-jersey-23/a7KoXjPyWLquJHBzbHyqpg" target="_blank" class="delivery-badge-btn bg-white" title="UberEats">
+              <img src="./img/uberEats.png" alt="UberEats" style="height: 20px;" />
+            </a>
+            <a href="YOUR_DOORDASH_URL_HERE" target="_blank" class="delivery-badge-btn bg-white" title="DoorDash">
+              <img src="./img/DoorDash.png" alt="DoorDash" style="height: 20px;" />
+            </a>
+          </div>
         </div>
       </div>
 
-       <!-- Footer Hours & Online Ordering -->
-     <div class="col-md-12 mb-12 text-center">
-      <h5 class="fw-bold">Order for Delivery</h5>
-      <p class="small text-muted mb-3">Order directly from our partners:</p>
+      <hr class="border-secondary my-4 opacity-25" />
 
-    <div class="delivery-links-wrapper w-100 mt-3">
-      <a href="https://grubhub.com/restaurant/maxs-delicatessen-1484-nj-23-wayne/15067224" target="_blank" class="delivery-badge-btn me-2 mb-2" title="Order on Grubhub">
-        GrubHub:- > <img src="./img/GrubHub.png" alt="Grubhub">
-      </a>
-      <a href="https://www.order.store/store/maxs-delicatessen-1484-new-jersey-23/a7KoXjPyWLquJHBzbHyqpg" target="_blank" class="delivery-badge-btn me-2 mb-2" title="Order on UberEats">
-        UberEats:- >  <img src="./img/uberEats.png" alt="UberEats">
-      </a>
-      <a href="YOUR_DOORDASH_URL_HERE" target="_blank" class="delivery-badge-btn mb-2" title="Order on DoorDash">
-        DoorDash:- > <img src="./img/DoorDash.png" alt="DoorDash">
-      </a>
-    </div>
-      <hr>
-
-      <div class="text-center py-2">
-        <p class="small mb-1 text-muted">
-         Fresh Food • Catering • Online Ordering
-        </p>
-        <p class="small mb-0 text-muted developer-sig">
-          Developed with ❤️ by <a href="#" target="_blank" class="developer-link">Sam C</a>
-        </p>
-          <p class="small mb-1 text-muted">© 2026 Max's Web Templates. All Rights Reserved.</p>
+      <div class="text-center small text-secondary">
+        <p class="mb-1">© 2027 Max’s Deli | Fresh Food • Catering • Online Ordering</p>
+        <p class="mb-0 developer-sig">Developed with ❤️ by Sam C</p>
       </div>
     </div>
   </footer>
 
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const guestInput = document.getElementById("guestCount");
+    const tierSelect = document.getElementById("platterTier");
+    const totalEl = document.getElementById("estimateTotal");
+
+    function updateEstimate() {
+      const guests = Math.max(0, Number(guestInput.value) || 0);
+      const rate = Number(tierSelect.value) || 0;
+      totalEl.textContent = `$${(guests * rate).toFixed(2)}`;
+    }
+
+    guestInput.addEventListener("input", updateEstimate);
+    tierSelect.addEventListener("change", updateEstimate);
+  </script>
 </body>
 
 </html>
